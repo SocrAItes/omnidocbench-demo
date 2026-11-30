@@ -1,0 +1,641 @@
+{
+  "mineru": [
+    {
+      "id": 166,
+      "text": 0.0,
+      "order": 0.0,
+      "gt_count": 15,
+      "matched": 15,
+      "pairs": 105,
+      "inversions": [],
+      "missing": []
+    },
+    {
+      "id": 174,
+      "text": 0.0006711409395973154,
+      "order": 0.0,
+      "gt_count": 18,
+      "matched": 18,
+      "pairs": 153,
+      "inversions": [],
+      "missing": []
+    },
+    {
+      "id": 180,
+      "text": 0.04415897230028101,
+      "order": 0.0,
+      "gt_count": 9,
+      "matched": 9,
+      "pairs": 36,
+      "inversions": [],
+      "missing": []
+    },
+    {
+      "id": 190,
+      "text": 0.0016366612111292963,
+      "order": 0.0,
+      "gt_count": 15,
+      "matched": 15,
+      "pairs": 105,
+      "inversions": [],
+      "missing": []
+    },
+    {
+      "id": 201,
+      "text": 0.0,
+      "order": 0.0,
+      "gt_count": 1,
+      "matched": 1,
+      "pairs": 0,
+      "inversions": [],
+      "missing": []
+    }
+  ],
+  "controls": [
+    {
+      "sample": "baseline",
+      "suite": "controls",
+      "method": "quick_match",
+      "label": "原样",
+      "text": 0.0,
+      "order": 0.0,
+      "gt_count": 15,
+      "matched": 15,
+      "pairs": 105,
+      "inversions": [],
+      "missing": []
+    },
+    {
+      "sample": "baseline",
+      "suite": "controls",
+      "method": "simple_match",
+      "label": "原样",
+      "text": 0.0,
+      "order": 0.06666666666666667,
+      "gt_count": 15,
+      "matched": 14,
+      "pairs": 91,
+      "inversions": [],
+      "missing": [
+        1
+      ]
+    },
+    {
+      "sample": "baseline",
+      "suite": "simple_fixed",
+      "method": "simple_match",
+      "label": "原样",
+      "text": 0.0,
+      "order": 0.0,
+      "gt_count": 15,
+      "matched": 15,
+      "pairs": 105,
+      "inversions": [],
+      "missing": []
+    },
+    {
+      "sample": "split",
+      "suite": "controls",
+      "method": "quick_match",
+      "label": "拆开首段",
+      "text": 0.0,
+      "order": 0.0,
+      "gt_count": 15,
+      "matched": 15,
+      "pairs": 105,
+      "inversions": [],
+      "missing": []
+    },
+    {
+      "sample": "split",
+      "suite": "controls",
+      "method": "simple_match",
+      "label": "拆开首段",
+      "text": 0.095004095004095,
+      "order": 0.06666666666666667,
+      "gt_count": 15,
+      "matched": 14,
+      "pairs": 91,
+      "inversions": [],
+      "missing": [
+        1
+      ]
+    },
+    {
+      "sample": "split",
+      "suite": "simple_fixed",
+      "method": "simple_match",
+      "label": "拆开首段",
+      "text": 0.095004095004095,
+      "order": 0.0,
+      "gt_count": 15,
+      "matched": 15,
+      "pairs": 105,
+      "inversions": [],
+      "missing": []
+    },
+    {
+      "sample": "swap",
+      "suite": "controls",
+      "method": "quick_match",
+      "label": "互换第 6、7 块",
+      "text": 0.0,
+      "order": 0.13333333333333333,
+      "gt_count": 15,
+      "matched": 15,
+      "pairs": 105,
+      "inversions": [
+        [
+          6,
+          7
+        ]
+      ],
+      "missing": []
+    },
+    {
+      "sample": "swap",
+      "suite": "controls",
+      "method": "simple_match",
+      "label": "互换第 6、7 块",
+      "text": 0.0,
+      "order": 0.2,
+      "gt_count": 15,
+      "matched": 14,
+      "pairs": 91,
+      "inversions": [
+        [
+          6,
+          7
+        ]
+      ],
+      "missing": [
+        1
+      ]
+    },
+    {
+      "sample": "swap",
+      "suite": "simple_fixed",
+      "method": "simple_match",
+      "label": "互换第 6、7 块",
+      "text": 0.0,
+      "order": 0.13333333333333333,
+      "gt_count": 15,
+      "matched": 15,
+      "pairs": 105,
+      "inversions": [
+        [
+          6,
+          7
+        ]
+      ],
+      "missing": []
+    },
+    {
+      "sample": "delete",
+      "suite": "controls",
+      "method": "quick_match",
+      "label": "删除第 6 块",
+      "text": 0.055692055692055695,
+      "order": 0.06666666666666667,
+      "gt_count": 15,
+      "matched": 14,
+      "pairs": 91,
+      "inversions": [],
+      "missing": [
+        6
+      ]
+    },
+    {
+      "sample": "delete",
+      "suite": "controls",
+      "method": "simple_match",
+      "label": "删除第 6 块",
+      "text": 0.055692055692055695,
+      "order": 0.13333333333333333,
+      "gt_count": 15,
+      "matched": 13,
+      "pairs": 78,
+      "inversions": [],
+      "missing": [
+        1,
+        6
+      ]
+    },
+    {
+      "sample": "delete",
+      "suite": "simple_fixed",
+      "method": "simple_match",
+      "label": "删除第 6 块",
+      "text": 0.055692055692055695,
+      "order": 0.06666666666666667,
+      "gt_count": 15,
+      "matched": 14,
+      "pairs": 91,
+      "inversions": [],
+      "missing": [
+        6
+      ]
+    }
+  ],
+  "page180_joined_text": 0.0016057808109193096,
+  "supplementary": [
+    {
+      "group": "holdout",
+      "id": 977,
+      "file": "scihub_j.1528-1167.2008.01552.x.pdf_3.jpg",
+      "text": 0.0,
+      "order": 0.1,
+      "sequence": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "gt": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": 142,
+      "file": "docstructbench_llm-raw-scihub-o.O-chem.200701981.pdf_9.jpg",
+      "text": 0.04377958079783638,
+      "order": 0.0,
+      "sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "gt": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "group": "holdout",
+      "id": 171,
+      "file": "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.05.085.pdf_4.jpg",
+      "text": 0.0005778676683039584,
+      "order": 0.0625,
+      "sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "gt": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "group": "positive",
+      "id": 162,
+      "file": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+      "text": 0.05258095543443411,
+      "order": 0.0,
+      "sequence": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "gt": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ]
+    },
+    {
+      "group": "positive",
+      "id": 165,
+      "file": "docstructbench_llm-raw-scihub-o.O-j.ab.2008.05.027.pdf_7.jpg",
+      "text": 0.0003557452863749555,
+      "order": 0.0,
+      "sequence": [
+        3,
+        4,
+        5,
+        9
+      ],
+      "gt": [
+        3,
+        4,
+        5,
+        9
+      ]
+    }
+  ],
+  "continuation_review": {
+    "development": [
+      {
+        "id": 166,
+        "file": "docstructbench_llm-raw-scihub-o.O-j.apcata.2004.01.008.pdf_6.jpg",
+        "pred": [],
+        "gt": [],
+        "matches": [],
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "id": 174,
+        "file": "docstructbench_llm-raw-scihub-o.O-j.ergon.2003.12.002.pdf_5.jpg",
+        "pred": [
+          [
+            11,
+            12
+          ]
+        ],
+        "gt": [
+          [
+            10,
+            11
+          ]
+        ],
+        "matches": [
+          {
+            "pred": [
+              11,
+              12
+            ],
+            "gt": [
+              10,
+              11
+            ],
+            "min_iou": 0.9016150564013887
+          }
+        ],
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "id": 180,
+        "file": "docstructbench_llm-raw-scihub-o.O-j.mseb.2009.12.004.pdf_2.jpg",
+        "pred": [
+          [
+            11,
+            16
+          ]
+        ],
+        "gt": [
+          [
+            10,
+            13
+          ]
+        ],
+        "matches": [
+          {
+            "pred": [
+              11,
+              16
+            ],
+            "gt": [
+              10,
+              13
+            ],
+            "min_iou": 0.8400782544667679
+          }
+        ],
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "id": 190,
+        "file": "docstructbench_llm-raw-scihub-o.O-s00128-007-9344-y.pdf_5.jpg",
+        "pred": [],
+        "gt": [],
+        "matches": [],
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "id": 201,
+        "file": "docstructbench_llm-raw-scihub-o.O-s00395-011-0222-8.pdf_10.jpg",
+        "pred": [
+          [
+            10,
+            11
+          ]
+        ],
+        "gt": [
+          [
+            4,
+            5
+          ]
+        ],
+        "matches": [
+          {
+            "pred": [
+              10,
+              11
+            ],
+            "gt": [
+              4,
+              5
+            ],
+            "min_iou": 0.8899678325123132
+          }
+        ],
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      }
+    ],
+    "holdout": [
+      {
+        "id": 977,
+        "file": "scihub_j.1528-1167.2008.01552.x.pdf_3.jpg",
+        "pred": [],
+        "gt": [],
+        "matches": [],
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "id": 142,
+        "file": "docstructbench_llm-raw-scihub-o.O-chem.200701981.pdf_9.jpg",
+        "pred": [],
+        "gt": [],
+        "matches": [],
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      },
+      {
+        "id": 171,
+        "file": "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.05.085.pdf_4.jpg",
+        "pred": [],
+        "gt": [],
+        "matches": [],
+        "tp": 0,
+        "fp": 0,
+        "fn": 0
+      }
+    ],
+    "positive": [
+      {
+        "id": 162,
+        "file": "docstructbench_llm-raw-scihub-o.O-j.1445-2197.2003.02751.x.pdf_3.jpg",
+        "pred": [],
+        "gt": [
+          [
+            5,
+            6
+          ]
+        ],
+        "matches": [],
+        "tp": 0,
+        "fp": 0,
+        "fn": 1
+      },
+      {
+        "id": 165,
+        "file": "docstructbench_llm-raw-scihub-o.O-j.ab.2008.05.027.pdf_7.jpg",
+        "pred": [
+          [
+            7,
+            11
+          ]
+        ],
+        "gt": [
+          [
+            5,
+            8
+          ]
+        ],
+        "matches": [
+          {
+            "pred": [
+              7,
+              11
+            ],
+            "gt": [
+              5,
+              8
+            ],
+            "min_iou": 0.9551711016745802
+          }
+        ],
+        "tp": 1,
+        "fp": 0,
+        "fn": 0
+      }
+    ]
+  },
+  "table_position_probe": {
+    "tables_original": {
+      "scihub_j.1528-1167.2008.01552.x.pdf_3.jpg": {
+        "pred_idx": [
+          0
+        ],
+        "pred_position": "",
+        "order": 0.1,
+        "table_edit": 0.046363636363636364
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.05.085.pdf_4.jpg": {
+        "pred_idx": [
+          0
+        ],
+        "pred_position": "",
+        "order": 0.0625,
+        "table_edit": 0.06925207756232687
+      }
+    },
+    "tables_fixed": {
+      "scihub_j.1528-1167.2008.01552.x.pdf_3.jpg": {
+        "pred_idx": [
+          0
+        ],
+        "pred_position": 26,
+        "order": 0.0,
+        "table_edit": 0.046363636363636364
+      },
+      "docstructbench_llm-raw-scihub-o.O-j.chroma.2005.05.085.pdf_4.jpg": {
+        "pred_idx": [
+          0
+        ],
+        "pred_position": 3275,
+        "order": 0.0,
+        "table_edit": 0.06925207756232687
+      }
+    }
+  }
+}

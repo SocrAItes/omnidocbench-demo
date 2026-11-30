@@ -1,0 +1,33 @@
+{
+  "timing": [
+    {
+      "incremental": 1.3086355830018874,
+      "full": 43.779396333004115
+    },
+    {
+      "full": 43.44032100000186,
+      "incremental": 1.2773489170067478
+    }
+  ],
+  "initial_seconds": 43.833090832980815,
+  "case": "docstructbench_llm-raw-scihub-o.O-s00128-007-9344-y.pdf_5.jpg",
+  "before": {
+    "text_block": 0.0016366612111292963,
+    "reading_order": 0.0
+  },
+  "after": {
+    "text_block": 0.0016366612111292963,
+    "reading_order": 0.13333333333333333
+  },
+  "original_means": {
+    "text_block": 0.009293354890201526,
+    "reading_order": 0.0
+  },
+  "revised_means": {
+    "text_block": 0.009293354890201526,
+    "reading_order": 0.026666666666666665
+  },
+  "hits": 4,
+  "recomputed": 1,
+  "all_page_values_identical": true
+}

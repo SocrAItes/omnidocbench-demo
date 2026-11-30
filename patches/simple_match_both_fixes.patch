@@ -1,0 +1,30 @@
+diff --git a/src/core/matching/match.py b/src/core/matching/match.py
+index 539edb3..3f2f952 100644
+--- a/src/core/matching/match.py
++++ b/src/core/matching/match.py
+@@ -710,8 +710,8 @@ def match_gt2pred_simple(gt_items, pred_items, line_type, img_name):
+             'pred_idx': [pred_idx],
+             'pred': pred_line,
+             'norm_pred': norm_pred_line,
+-            'pred_category_type': get_pred_category_type(pred_idx, pred_items) if pred_idx else "",
+-            'pred_position': pred_items[pred_idx]['position'][0] if pred_idx else "",
++            'pred_category_type': get_pred_category_type(pred_idx, pred_items) if pred_idx != "" else "",
++            'pred_position': pred_items[pred_idx]['position'][0] if pred_idx != "" else "",
+             'edit': edit,
+             'img_id': img_name
+         })
+diff --git a/src/dataset/end2end_dataset.py b/src/dataset/end2end_dataset.py
+index 633a28a..2e3516f 100644
+--- a/src/dataset/end2end_dataset.py
++++ b/src/dataset/end2end_dataset.py
+@@ -2125,7 +2125,9 @@ class End2EndDataset():
+     #0403 提取gt的table跟pred的table进行匹配 -> 未匹配上的pred_table 去掉html格式然后丢进去混合匹配
+     def process_get_matched_elements(self, sample, pred_content, img_name):
+         if self.match_method == 'simple_match':   # add match choice
+-            match_gt2pred = match_gt2pred_simple
++            def match_gt2pred(gt_items, pred_items, line_type, img_name):
++                matches, _ = match_gt2pred_simple(gt_items, pred_items, line_type, img_name)
++                return matches
+         elif self.match_method == 'quick_match':
+             def match_gt2pred(gt_items, pred_items, line_type, img_name):
+                 return match_gt2pred_quick(

@@ -1,0 +1,13 @@
+{
+  "original": {
+    "correct": 0.16666666666666666,
+    "moved": 0.16666666666666666
+  },
+  "patched": {
+    "correct": 0.0,
+    "moved": 0.3333333333333333
+  },
+  "cache_hits": 4,
+  "recomputed": 1,
+  "full_and_incremental_scores_match": true
+}
